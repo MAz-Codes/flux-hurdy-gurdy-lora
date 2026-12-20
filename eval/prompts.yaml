@@ -1,0 +1,47 @@
+# Evaluation prompts (fast track).
+# Every prompt is generated paired: same seeds at strength 0 (no LoRA) and at each LoRA strength.
+# posture: true marks prompts where a person plays the instrument (posture check applies).
+fast_track:
+  strengths: [0.0, 0.8, 1.0]
+  checkpoints: last 2
+  seeds: eval              # eval/seeds.txt
+sets:
+  studio:                  # like the training data
+    - id: studio_threequarter
+      prompt: "mzgurdy hurdy-gurdy, three-quarter view of the whole object, soft even studio light, plain light grey studio background"
+    - id: studio_side
+      prompt: "mzgurdy hurdy-gurdy, side view of the whole object, carved head, inlaid wood, soft even studio light, plain light grey studio background"
+    - id: studio_keybox
+      prompt: "mzgurdy hurdy-gurdy, close-up of the keybox from the side, even studio lighting, plain light grey studio background"
+  new_scenes:              # never in the training data
+    - id: scene_street
+      prompt: "a street musician playing a mzgurdy hurdy-gurdy in a busy city square, daylight"
+      posture: true
+    - id: scene_tavern
+      prompt: "a mzgurdy hurdy-gurdy on a wooden table in a candle-lit medieval tavern"
+    - id: scene_stage
+      prompt: "a musician playing a mzgurdy hurdy-gurdy on a concert stage, warm spotlights"
+      posture: true
+    - id: scene_alley
+      prompt: "a player playing a mzgurdy hurdy-gurdy in a neon-lit rainy alley at night"
+      posture: true
+    - id: scene_painting
+      prompt: "an oil painting of a mzgurdy hurdy-gurdy resting on a chair by a window"
+  other_instruments:       # no trigger; bleed check (does a violin get a crank?)
+    - id: other_violin
+      prompt: "a violin on a wooden table, studio photo"
+    - id: other_accordion
+      prompt: "a musician playing an accordion on a street corner"
+  plain_word:              # no "mzgurdy"; strengths 0 and 1.0 only, final checkpoint and the one before
+    strengths: [0.0, 1.0]
+    seeds: plain
+    prompts:
+      - id: plain_photo
+        prompt: "a photo of a hurdy-gurdy"
+      - id: plain_musician
+        prompt: "a musician playing a hurdy-gurdy"
+        posture: true
+      - id: plain_table
+        prompt: "a hurdy-gurdy on a wooden table"
+      - id: plain_keybox
+        prompt: "close-up of a hurdy-gurdy keybox"

@@ -1,0 +1,7 @@
+# Fixed seeds. torch.Generator().manual_seed(seed) on the CPU, as in scripts/flux3.py.
+# baseline gate: 4 prompts x these 8 seeds, base model, no LoRA
+baseline: 0 1 2 3 4 5 6 7
+# evaluation (fast track): every eval prompt x these 2 seeds, paired across strengths and checkpoints
+eval: 100 101
+# plain-word prompts reuse the baseline gate prompts, so they use baseline seeds 0 1 (strength 0 images = gate images)
+plain: 0 1

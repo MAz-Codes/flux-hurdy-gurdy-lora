@@ -1,0 +1,30 @@
+# Python environments and caches
+.venv-train/
+.venv-aitk/
+__pycache__/
+.env
+
+# Model weights and the Hugging Face cache (download with scripts/download_models.py)
+.hf-cache/
+.aitk-models/
+*.safetensors
+*.ckpt
+*.pt
+
+# Trainer source (clone it, see README)
+third_party/
+
+# Museum originals (re-download with scripts/fetch_museum.py)
+data/raw/
+
+# Training caches
+data/processed/**/_latent_cache/
+data/processed/**/_t_e_cache/
+data/processed/**/.aitk_size.npz
+
+# Generated images (rebuild with reproduce.sh)
+eval/results/images/
+eval/baseline/gate/
+
+# Machine-specific settings
+scripts/env.local.sh

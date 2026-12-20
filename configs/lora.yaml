@@ -1,0 +1,75 @@
+# LoRA for FLUX 3 Image Klein Base on 22 CC0 museum photos of the hurdy-gurdy.
+# Trainer: ostris/ai-toolkit (arch flux3), run through scripts/train.py, which sets the
+# training seed (meta.training_seed) for Python, numpy and torch before ai-toolkit starts.
+# All paths are relative to the repo root.
+job: extension
+config:
+  name: mzgurdy_r32
+  process:
+    - type: sd_trainer
+      training_folder: output
+      device: cuda:0
+      network:
+        type: lora
+        linear: 32
+        linear_alpha: 32
+      save:
+        dtype: bf16
+        save_every: 250
+        max_step_saves_to_keep: 12
+        push_to_hub: false
+      datasets:
+        - folder_path: data/processed/train
+          caption_ext: txt
+          caption_dropout_rate: 0.05
+          shuffle_tokens: false
+          cache_latents_to_disk: true
+          cache_text_embeddings: true
+          resolution: [768]
+      train:
+        batch_size: 1
+        steps: 1500                 # fast track cap
+        gradient_accumulation_steps: 1
+        train_unet: true
+        train_text_encoder: false
+        gradient_checkpointing: true
+        noise_scheduler: flowmatch
+        timestep_type: shift        # ai-toolkit's flux3 default
+        optimizer: adamw8bit
+        lr: 1.0e-4
+        dtype: bf16
+        unload_text_encoder: false  # embeddings are cached; the toolkit unloads the TE itself
+      model:
+        name_or_path: .hf-cache/models--black-forest-labs--flux-3-image-klein-base/snapshots/617a460237d514f6affc64684ca4e7fb2edecd5c
+        te_name_or_path: .hf-cache/models--black-forest-labs--flux-3-image-klein-base/snapshots/617a460237d514f6affc64684ca4e7fb2edecd5c/text_encoder
+        arch: flux3
+        quantize: true
+        qtype: convrot8             # ai-toolkit's flux3 default (8-bit)
+        quantize_te: true
+        qtype_te: convrot8
+        low_vram: false             # true parks both models in system RAM: 23.8 GB peak, killed by systemd-oomd
+        model_kwargs:
+          match_target_res: true
+      sample:
+        sampler: flowmatch
+        sample_every: 250
+        width: 768
+        height: 768
+        guidance_scale: 3.5
+        sample_steps: 28
+        seed: 42
+        walk_seed: false
+        neg: ""
+        prompts:
+          # 1 in-distribution, 3 new scenes: watch for the museum pose/backdrop leaking into scenes
+          - "mzgurdy hurdy-gurdy, three-quarter view of the whole object, soft even studio light, plain light grey studio background"
+          - "a street musician playing a mzgurdy hurdy-gurdy in a busy city square, daylight"
+          - "a mzgurdy hurdy-gurdy lying on a wooden table in a candle-lit medieval tavern"
+          - "close-up of a mzgurdy hurdy-gurdy keybox, warm side light"
+      logging:
+        log_every: 1
+        use_ui_logger: true         # writes output/<name>/loss_log.db, exported to CSV
+meta:
+  name: mzgurdy_r32
+  version: "1.0"
+  training_seed: 42

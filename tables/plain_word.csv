@@ -1,0 +1,4 @@
+checkpoint,strength,n,checklist_mean,checklist_sd,core_mechanism_pct,vs_base_n_pairs,vs_base_n_nonzero,vs_base_p,vs_base_r_rb,vs_base_mean_diff
+none,0.0,8,2.375,0.5175491695067657,0.0,,,,,
+1250,1.0,8,2.625,0.7440238091428449,0.0,8,5,0.75,0.3333333333333333,0.25
+1500,1.0,8,2.875,0.3535533905932738,0.0,8,6,0.21875,0.6666666666666666,0.5

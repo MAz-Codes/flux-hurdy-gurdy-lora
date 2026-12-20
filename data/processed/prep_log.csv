@@ -1,0 +1,33 @@
+source_file,accession_number,museum,status,reason,out_file,bucket,crop_box,width,height,sha256
+data/raw/cma_2020-422_00.jpg,2020.422,CMA,train,"bucket 2:1, 6% trimmed",data/processed/train/cma_2020-422_00.jpg,2:1,,2048,1024,c226c6bb7de95953df6d942ff9201a7bc98625ce6a235da22b70baf9a0c0785e
+data/raw/cma_2020-422_01.jpg,2020.422,CMA,dropped,balance: same camera angle as _02 (top oblique from the head); _02 kept because the open keybox lid adds variety,,,,,,
+data/raw/cma_2020-422_02.jpg,2020.422,CMA,train,"bucket 1:1, 7% trimmed",data/processed/train/cma_2020-422_02.jpg,1:1,,1024,1024,03f2fc791b47def10dc6b4ae37191a216fdac2abaedbb221f2c4fb600c5d8050
+data/raw/cma_2020-422_03.jpg,2020.422,CMA,train,"bucket 3:2, 3% trimmed",data/processed/train/cma_2020-422_03.jpg,3:2,,1536,1024,4313e1aabf3d0d1e05e5472570511ffac167d499b96b75811dd558e31c9eae2c
+data/raw/cma_2020-422_04.jpg,2020.422,CMA,dropped,balance: mirror of _03 (oblique from above),,,,,,
+data/raw/cma_2020-422_05.jpg,2020.422,CMA,train,"bucket 4:3, 4% trimmed",data/processed/train/cma_2020-422_05.jpg,4:3,,1365,1024,a30443a7bf86211f7cc28de57085e563d5c3337dc86d8d7eff3d22c79e6de19d
+data/raw/cma_2020-422_06.jpg,2020.422,CMA,dropped,balance: same side view as _00,,,,,,
+data/raw/cma_2020-422_07.jpg,2020.422,CMA,train,"bucket 3:2, 8% trimmed",data/processed/train/cma_2020-422_07.jpg,3:2,,1536,1024,746a98275d337932cd4c81edb1c86ce2c2d63dad691eedb5822212d6b82a9783
+data/raw/cma_2020-422_08.jpg,2020.422,CMA,train,"bucket 4:3, 10% trimmed",data/processed/train/cma_2020-422_08.jpg,4:3,,1365,1024,525bdb14ebb726c6ad73e380e1b909fd82e09e3d32ef6b7eaccec980c917d40c
+data/raw/cma_2020-422_09.jpg,2020.422,CMA,train,"bucket 9:16, 4% trimmed",data/processed/train/cma_2020-422_09.jpg,9:16,,1024,1821,92f411713bf32989df55d0cf1b08078178adf3eeed79cc18e2e6ac48443a3ac3
+data/raw/cma_2020-422_10.jpg,2020.422,CMA,dropped,balance: same top-down view as _09,,,,,,
+data/raw/cma_2020-422_11.jpg,2020.422,CMA,train,"bucket 2:3, 1% trimmed",data/processed/train/cma_2020-422_11.jpg,2:3,,1024,1536,3e8db6a8eebad8fdd7d6280cd41c5f53f88bb0b6bd12b110208a2d7e0fd72ba8
+data/raw/cma_1918-378_00.jpg,1918.378,CMA,train,"bucket 2:3, 4% trimmed",data/processed/train/cma_1918-378_00.jpg,2:3,,1024,1536,b38ffd122904b2710e1f29e14ac2821fe7d08451b15a35574c64d12f98623a8c
+data/raw/cma_1918-378_01.jpg,1918.378,CMA,train,"bucket 2:3, 2% trimmed",data/processed/train/cma_1918-378_01.jpg,2:3,,1024,1536,5316e5332134524cdc7b9619b69cb96020c93b011e6214a00715c5af327c75d2
+data/raw/cma_1918-378_02.jpg,1918.378,CMA,train,"bucket 16:9, 5% trimmed",data/processed/train/cma_1918-378_02.jpg,16:9,,1820,1024,11a03e38dea41c47f602f099212be342ad2ef46e55ec428d04cf7ea1e29f4676
+data/raw/cma_1918-378_03.jpg,1918.378,CMA,train,"label cropped out; bucket 3:4, 5% trimmed",data/processed/train/cma_1918-378_03.jpg,3:4,"0.28,0.0,1.0,1.0",1024,1365,9de3418ac260d01b3036cbd3a0f33db05156107c7bbef9757ccd9270aa2ad804
+data/raw/cma_1918-378_04.jpg,1918.378,CMA,train,"bucket 16:9, 3% trimmed",data/processed/train/cma_1918-378_04.jpg,16:9,,1821,1024,926f7b566e49f32ee22be8cf2e5bd95e3b590559fc46887a9cbbdef3bbaeea87
+data/raw/cma_1918-378_05.jpg,1918.378,CMA,train,"bucket 16:9, 2% trimmed",data/processed/train/cma_1918-378_05.jpg,16:9,,1821,1024,e17ac004f381c7897306dad77af8fab9152fd8d5f7ba84f6ff88d7ef851dbe8c
+data/raw/cma_1918-378_06.jpg,1918.378,CMA,dropped,label: painted accession number '18.378' on the tail-end body next to the crank,,,,,,
+data/raw/cma_1918-354_00.jpg,1918.354,CMA,train,"bucket 3:4, 5% trimmed",data/processed/train/cma_1918-354_00.jpg,3:4,,1024,1365,a974d73160c23526d6a053adf71800764876c52e692d16312f622c131128b7b2
+data/raw/cma_1918-354_01.jpg,1918.354,CMA,train,"bucket 2:3, 3% trimmed",data/processed/train/cma_1918-354_01.jpg,2:3,,1024,1536,7fffe0c26e8d8354a03ef8e751da948fd8052d6885e3f68b7abc64aae414fced
+data/raw/cma_1918-354_02.jpg,1918.354,CMA,train,"bucket 16:9, 3% trimmed",data/processed/train/cma_1918-354_02.jpg,16:9,,1821,1024,b5a0c59a628fbf1241f63a308e7fb5883ea3f179a0adcffb872a34008d86ef7f
+data/raw/cma_1918-354_03.jpg,1918.354,CMA,train,"label cropped out; bucket 3:4, 2% trimmed",data/processed/train/cma_1918-354_03.jpg,3:4,"0.25,0.0,1.0,1.0",1024,1365,fe6285367d5682ecbee17e1e58ba4154bc3c8277d4e934c21da68360616cb3dd
+data/raw/cma_1918-354_04.jpg,1918.354,CMA,train,"bucket 16:9, 1% trimmed",data/processed/train/cma_1918-354_04.jpg,16:9,,1820,1024,ae1d145b44339cc63d7cbfa271b7d492fbcb5e613954eafb738aa9415b0b32eb
+data/raw/cma_1918-354_05.jpg,1918.354,CMA,train,"bucket 3:2, 2% trimmed",data/processed/train/cma_1918-354_05.jpg,3:2,,1536,1024,65ac61cc24b3762c597d0b1c52915e65a82d0536d47ca2cfdb4ac251e2b5fcc2
+data/raw/cma_1918-354_06.jpg,1918.354,CMA,dropped,"label: painted accession number '18.354' on the tail-end body, centre of the object",,,,,,
+data/raw/met_1983-487-1_00.jpg,1983.487.1,Met,holdout,"bucket 4:3, 2% trimmed",data/processed/holdout/met_1983-487-1_00.jpg,4:3,,1365,1024,a96fc678f1779185a9ff3f507af75a2be6fc9bc5cf7adbfbb946af990566c72c
+data/raw/met_1983-487-1_01.jpg,1983.487.1,Met,holdout,"bucket 4:3, 4% trimmed",data/processed/holdout/met_1983-487-1_01.jpg,4:3,,1365,1024,72ba25d0f16c468a6e87887fa09b35ec962446d61e6f91e9efc5a5bf5b923413
+data/raw/met_89-4-1059_00.jpg,89.4.1059,Met,train,"bucket 4:3, 5% trimmed",data/processed/train/met_89-4-1059_00.jpg,4:3,,1365,1024,b7c79313d41cbafc4593fd3245a8a146c31a3704f8dcab458c2a7d595f312485
+data/raw/met_89-4-1059_01.jpg,89.4.1059,Met,train,"bucket 3:4, 0% trimmed",data/processed/train/met_89-4-1059_01.jpg,3:4,,1024,1366,6aca7459a8f4d28c7dee033d36f18af7ded1cab8787a0362492ffb9c3b1ea70a
+data/raw/met_89-4-1058_00.jpg,89.4.1058,Met,dropped,resolution: short side 194 px < 1024,,,,,,
+data/raw/met_89-4-1055_00.jpg,89.4.1055,Met,dropped,resolution: short side 184 px < 1024,,,,,,
